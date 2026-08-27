@@ -1,0 +1,10 @@
+{
+  "future_tolerance_seconds": 300,
+  "missing_age_seconds": 999999,
+  "sender_silent_after_seconds": 7200,
+  "sources": [
+    "daily-backup-report",
+    "daily-operations-report"
+  ],
+  "stale_after_seconds": 108000
+}

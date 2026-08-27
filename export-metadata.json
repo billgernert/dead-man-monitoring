@@ -1,0 +1,15 @@
+{
+  "description": "Completion-age monitoring that distinguishes missed work from a stopped heartbeat sender.",
+  "export_date": "2026-08-27",
+  "homepage": "https://billgernert.com/dead-man-monitoring/",
+  "license": "Apache-2.0",
+  "name": "dead-man-monitoring",
+  "topics": [
+    "monitoring",
+    "reliability",
+    "observability",
+    "zabbix",
+    "jenkins",
+    "python"
+  ]
+}
